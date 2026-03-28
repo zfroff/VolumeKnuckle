@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# Temp files the program generates
+*.wav
+
+# OS
+.DS_Store
+Thumbs.db

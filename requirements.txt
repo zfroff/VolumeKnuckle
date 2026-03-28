@@ -1,0 +1,13 @@
+# Core
+opencv-python>=4.8.0
+mediapipe==0.10.14
+
+# Windows volume control
+pycaw>=20240208
+comtypes>=1.4.1
+
+# Brightness control
+screen-brightness-control>=0.23.0
+
+# Music playback
+pygame>=2.5.0
